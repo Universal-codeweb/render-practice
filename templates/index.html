@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Render Practice</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <h1>{{ greeting }}</h1>
+      <p>This simple Flask app is ready to deploy on Render without a database.</p>
+      <p class="subtitle">Current server time: <span>{{ now }}</span></p>
+      <form method="post" class="name-form">
+        <label for="name">Say hello to your app:</label>
+        <input id="name" name="name" type="text" placeholder="Enter your name" value="{{ name }}">
+        <button type="submit">Update greeting</button>
+      </form>
+    </section>
+    <section class="info">
+      <h2>How it works</h2>
+      <p>Submit your name and the server will render a personalized greeting. This site uses only Flask and is suitable for GitHub and Render deployment.</p>
+    </section>
+  </main>
+</body>
+</html>
